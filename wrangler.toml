@@ -1,0 +1,6 @@
+name = "timestamp-converter"
+compatibility_date = "2026-01-18"
+
+# Static assets configuration
+[assets]
+directory = "./dist"
